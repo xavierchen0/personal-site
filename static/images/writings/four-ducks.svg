@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="218" viewBox="0 0 600 218"
+     role="img" aria-labelledby="title description">
+  <title id="title">Donald, Huey, Dewey and Louie</title>
+  <desc id="description">Four ducks in a row, each named underneath. Donald wears a sailor hat and bow tie. Huey wears red, Dewey wears blue and Louie wears green.</desc>
+  <defs>
+    <!-- Draw each duck in the same local coordinates, with its feet at y = 154. -->
+    <g id="feet" fill="#ffb338">
+      <path d="M67 128l-1 14c-7 1-13 3-16 6-3 4 3 6 11 5l17-2c5-1 6-4 3-6l-6-2 1-15z"/>
+      <path d="M88 130l1 15c-2 3-3 7 2 8 7 2 23 1 30-2 4-2 2-5-2-5l-6 0c1-3-2-4-6-3l-9 2-2-16z"/>
+    </g>
+    <g id="body">
+      <use href="#feet"/>
+      <path fill="#fffdf7" d="M97 99c9 11 11 27 1 36-8 9-25 11-39 8-11-2-20-6-25-15l-10-6 12-1c-5-4-8-8-8-11 7 4 13 5 19 3l14-16z"/>
+      <path fill="currentColor" d="M61 91c9-4 24-4 32 1 8 7 12 17 13 28-11 8-34 11-53 6-2-8 0-24 8-35z"/>
+    </g>
+    <g id="resting-wing">
+      <path fill="#fffdf7" d="M49 107c-3 5-2 13 2 18 3 3 6 3 7 0 4 4 8 3 8-1 5 2 8-1 6-5l-9-13z"/>
+      <path fill="currentColor" d="M61 93c-8-2-15 6-15 15 3 4 11 7 19 5l5-13"/>
+    </g>
+    <g id="face">
+      <path fill="#fffdf7" d="M49 51c6-13 23-19 39-15 14 3 24 14 24 29 0 15-11 29-27 33-16 5-33 0-40-10-5-1-9-5-11-9l9 1c-5-4-8-8-8-12l9 3c-2-8 0-15 5-20z"/>
+      <g fill="#fff">
+        <ellipse cx="99" cy="60" rx="7.2" ry="13" transform="rotate(9 99 60)"/>
+        <ellipse cx="84" cy="60" rx="9" ry="15" transform="rotate(9 84 60)"/>
+      </g>
+    </g>
+    <g id="pupils" fill="#292a33" stroke="none">
+      <ellipse cx="87" cy="64" rx="3.4" ry="6.4"/>
+      <ellipse cx="101" cy="63" rx="2.9" ry="5.6"/>
+    </g>
+    <g id="bill">
+      <path fill="#f5a02d" d="M68 77c7 1 19 3 28 2l20-7c-1 9-10 18-20 20-13 3-23-3-28-15z"/>
+      <path fill="#ffc34a" d="M66 74c4-6 11-7 19-4 7 3 14 4 23 0 5-2 8-5 11-4 4 1 5 5 1 9-7 7-21 10-34 7-8-1-14-5-18-5"/>
+      <path fill="none" stroke-width="1.6" d="M67 72q-4 2-4 6"/>
+    </g>
+    <g id="cap">
+      <path fill="currentColor" d="M43 50c-4-12 0-23 10-29 11-7 28-5 37 3 6 4 9 10 11 16-20-1-40 3-58 10z"/>
+      <path fill="none" opacity=".46" stroke-width="1.5" d="M58 21c-7 7-9 16-8 24"/>
+      <path fill="currentColor" d="M55 44c15-7 35-11 52-9 6 1 11 3 14 6-10-1-19 0-28 3-13 4-25 7-38 6z"/>
+      <ellipse fill="currentColor" cx="62" cy="18" rx="5" ry="2.5" transform="rotate(-10 62 18)"/>
+    </g>
+  </defs>
+
+  <g fill="#ebebe6">
+    <ellipse cx="76" cy="167" rx="51" ry="4"/>
+    <ellipse cx="226" cy="167" rx="45" ry="4"/>
+    <ellipse cx="376" cy="167" rx="45" ry="4"/>
+    <ellipse cx="526" cy="167" rx="45" ry="4"/>
+  </g>
+  <g stroke="#292a33" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+    <g id="donald" transform="translate(-10 -4) scale(1.11)" color="#3373ad">
+      <use href="#body"/>
+      <use href="#resting-wing"/>
+      <path fill="#356fa8" d="M56 88l16 2 19 7 11-4-6 15-15-6-13 6-16-12z"/>
+      <path fill="none" stroke="#ffe19a" stroke-width="2" d="M54 93l15 11 9-4m-28 9q5 3 12 3"/>
+      <use href="#face"/>
+      <use href="#pupils" transform="translate(0 -1)"/>
+      <use href="#bill"/>
+      <path fill="#292a33" d="M58 37c-9 4-15 1-20-2l3 6-6 2c9 4 18 1 25-3z"/>
+      <path fill="#3b7db9" d="M52 39c-7-6-14-9-12-17 2-7 11-10 22-10 9 0 17-5 24-4 10 1 13 9 8 16-4 6-12 10-17 15z"/>
+      <path fill="#252d3b" d="M52 36c8 1 18-1 29-7l4 7c-9 7-20 9-30 9z"/>
+      <path fill="#d94b42" d="M81 103l-11-5c-3-1-5 2-4 5l2 9c1 3 3 3 6 1l8-5 9 4c4 2 5 0 5-3l-1-9c0-3-2-4-5-2z"/>
+      <ellipse fill="#f36a53" cx="82" cy="105" rx="3.8" ry="4.5"/>
+    </g>
+    <g id="huey" transform="translate(145 18) scale(.97)" color="#dc5551">
+      <use href="#body"/>
+      <use href="#resting-wing"/>
+      <use href="#face"/>
+      <use href="#pupils"/>
+      <use href="#bill"/>
+      <use href="#cap"/>
+    </g>
+    <g id="dewey" transform="translate(295 18) scale(.97)" color="#4f99d2">
+      <use href="#body"/>
+      <use href="#resting-wing"/>
+      <!-- A wave gives Dewey a different silhouette even in grayscale. -->
+      <path fill="#fffdf7" d="M99 107c8-2 12-7 15-14 0-5-1-10 2-11 3-1 4 3 5 6 2-5 4-9 7-8 3 1 1 7 0 10 4-3 7-4 8-2 2 4-4 11-9 15-7 8-15 12-25 13z"/>
+      <path fill="currentColor" d="M92 96c6-2 12 2 16 9l-4 12-8 1"/>
+      <g transform="rotate(-5 76 90)">
+        <use href="#face"/>
+        <use href="#pupils" transform="translate(1 -2)"/>
+        <use href="#bill"/>
+        <use href="#cap"/>
+      </g>
+    </g>
+    <g id="louie" transform="translate(445 18) scale(.97)" color="#59a36b">
+      <use href="#body"/>
+      <path fill="#fffdf7" d="M62 108c4 5 9 7 16 4l8-5c4-2 6 1 4 4 4-1 6 2 3 5-4 4-12 7-20 7-9 0-15-5-18-10z"/>
+      <path fill="currentColor" d="M63 95c-8-1-14 5-15 15l13 7 8-12"/>
+      <g transform="rotate(4 76 90)">
+        <use href="#face"/>
+        <use href="#pupils" transform="translate(-2 0)"/>
+        <use href="#bill"/>
+        <use href="#cap" transform="rotate(-7 73 43)"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#252732" font-family="Inconsolata, ui-monospace, Menlo, Consolas, monospace"
+     font-size="25" font-weight="bold" text-anchor="middle">
+    <text x="76" y="202">Donald</text>
+    <text x="226" y="202">Huey</text>
+    <text x="376" y="202">Dewey</text>
+    <text x="526" y="202">Louie</text>
+  </g>
+</svg>

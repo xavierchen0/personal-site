@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="419" height="342" viewBox="0 0 419 342"
+     role="img" aria-labelledby="title description">
+  <title id="title">Two-spot permutations grouped by the ducks chosen</title>
+  <desc id="description">Each box is named for one pair of ducks and contains its two possible orders. The pairs are Donald and Huey, Donald and Dewey, Donald and Louie, Huey and Dewey, Huey and Louie, and Dewey and Louie.</desc>
+  <style>
+    text { font-family: Inconsolata, ui-monospace, Menlo, Consolas, monospace; fill: #252732; font-size: 14px; }
+    .selection { font-size: 17px; font-weight: bold; text-anchor: middle; }
+    .arrow { fill: #565f69; }
+  </style>
+  <defs>
+    <g id="head" stroke="#292a33" stroke-width="1.05" stroke-linejoin="round">
+      <path fill="#fffdf7" d="M5 10Q7 5 13 6q7 0 8 7c.8 4-2 8-7 9-5 1-8-1-10-4l-2-2 3 .3L3 13l2 .6z"/>
+      <ellipse cx="17.7" cy="12.4" rx="1.8" ry="3.1" fill="white" stroke-width=".7"/>
+      <ellipse cx="13.2" cy="12.5" rx="2.3" ry="3.6" fill="white" stroke-width=".7"/>
+      <path stroke-width="1.9" stroke-linecap="round" d="M14 12.6v1.3m4.2-1.7v1.2"/>
+      <path fill="#ffbc45" d="M10 16c2-2 4-.6 6.8-.4 2.6.2 4.4-2.4 6.4-2.1 2.5.6.2 3.7-2.3 5.1-4.6 2.3-8 .7-10.9-2.6z"/>
+    </g>
+    <g id="cap" stroke="#292a33" stroke-width="1.1" stroke-linejoin="round" fill="currentColor">
+      <path d="M3.6 10.6C2.4 3 7 .6 12.1 2c3.1.9 4.3 2.7 5.7 5.1l-2.6 1.7z"/>
+      <path d="M5.3 9.3c5-2 11.8-4.5 17.4-1.9-.3 1.3-3.8 1.1-7.1 2-4.3 1.2-6.4 2.2-10.1 2z"/>
+    </g>
+    <g id="donald">
+      <use href="#head"/>
+      <path fill="#292a33" d="M7 7.2Q3.4 8.4 1 6.6l.7 1.8L0 9q3 2 7.4-.5z"/>
+      <path fill="#3377ae" stroke="#292a33" stroke-width="1.1" d="M6.5 8C3 6.9 1.7 4 3.4 2.7 5.1 1 8.5 2 11.2 1.1c6.6-2.1 7.9 2.9 4.3 5.6l-4.3 2.6z"/>
+      <path fill="#243043" d="M5 7c3.8.8 7.6-.7 11-2.3l.9 2.2C13.8 9 8.8 11 5.9 9.8z"/>
+      <path fill="#dd534b" stroke="#292a33" stroke-width=".8" stroke-linejoin="round" d="m6.9 20 4 1.6 3.6-1.8.4 4.6-3.9-1.5-3.8 1.7z"/>
+    </g>
+    <g id="huey" color="#dc5551">
+      <use href="#head"/>
+      <use href="#cap"/>
+    </g>
+    <g id="dewey" color="#4f99d2">
+      <use href="#head"/>
+      <use href="#cap" transform="rotate(-9 10 8)"/>
+    </g>
+    <g id="louie" color="#59a36b">
+      <use href="#head"/>
+      <use href="#cap"/>
+    </g>
+    <g id="box">
+      <rect x="1" y="1" width="196" height="103" rx="7" fill="#fff"/>
+      <path d="M1 8q0-7 7-7h182q7 0 7 7v24H1z" fill="#edf5ef"/>
+      <path d="M1 32h196" stroke="#b2c6b9"/>
+      <rect x="1" y="1" width="196" height="103" rx="7" fill="none" stroke="#799582" stroke-width="1.5"/>
+    </g>
+  </defs>
+
+  <g class="combination" transform="translate(5 5)">
+    <use href="#box"/>
+    <text class="selection" x="99" y="22">Donald and Huey</text>
+    <g class="permutation" transform="translate(0 52)">
+      <use href="#donald" x="8" y="-12"/>
+      <text x="36" y="5">Donald</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#huey" x="108" y="-12"/>
+      <text x="136" y="5">Huey</text>
+    </g>
+    <g class="permutation" transform="translate(0 85)">
+      <use href="#huey" x="8" y="-12"/>
+      <text x="36" y="5">Huey</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#donald" x="108" y="-12"/>
+      <text x="136" y="5">Donald</text>
+    </g>
+  </g>
+
+  <g class="combination" transform="translate(216 5)">
+    <use href="#box"/>
+    <text class="selection" x="99" y="22">Donald and Dewey</text>
+    <g class="permutation" transform="translate(0 52)">
+      <use href="#donald" x="8" y="-12"/>
+      <text x="36" y="5">Donald</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#dewey" x="108" y="-12"/>
+      <text x="136" y="5">Dewey</text>
+    </g>
+    <g class="permutation" transform="translate(0 85)">
+      <use href="#dewey" x="8" y="-12"/>
+      <text x="36" y="5">Dewey</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#donald" x="108" y="-12"/>
+      <text x="136" y="5">Donald</text>
+    </g>
+  </g>
+
+  <g class="combination" transform="translate(5 120)">
+    <use href="#box"/>
+    <text class="selection" x="99" y="22">Donald and Louie</text>
+    <g class="permutation" transform="translate(0 52)">
+      <use href="#donald" x="8" y="-12"/>
+      <text x="36" y="5">Donald</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#louie" x="108" y="-12"/>
+      <text x="136" y="5">Louie</text>
+    </g>
+    <g class="permutation" transform="translate(0 85)">
+      <use href="#louie" x="8" y="-12"/>
+      <text x="36" y="5">Louie</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#donald" x="108" y="-12"/>
+      <text x="136" y="5">Donald</text>
+    </g>
+  </g>
+
+  <g class="combination" transform="translate(216 120)">
+    <use href="#box"/>
+    <text class="selection" x="99" y="22">Huey and Dewey</text>
+    <g class="permutation" transform="translate(0 52)">
+      <use href="#huey" x="8" y="-12"/>
+      <text x="36" y="5">Huey</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#dewey" x="108" y="-12"/>
+      <text x="136" y="5">Dewey</text>
+    </g>
+    <g class="permutation" transform="translate(0 85)">
+      <use href="#dewey" x="8" y="-12"/>
+      <text x="36" y="5">Dewey</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#huey" x="108" y="-12"/>
+      <text x="136" y="5">Huey</text>
+    </g>
+  </g>
+
+  <g class="combination" transform="translate(5 235)">
+    <use href="#box"/>
+    <text class="selection" x="99" y="22">Huey and Louie</text>
+    <g class="permutation" transform="translate(0 52)">
+      <use href="#huey" x="8" y="-12"/>
+      <text x="36" y="5">Huey</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#louie" x="108" y="-12"/>
+      <text x="136" y="5">Louie</text>
+    </g>
+    <g class="permutation" transform="translate(0 85)">
+      <use href="#louie" x="8" y="-12"/>
+      <text x="36" y="5">Louie</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#huey" x="108" y="-12"/>
+      <text x="136" y="5">Huey</text>
+    </g>
+  </g>
+
+  <g class="combination" transform="translate(216 235)">
+    <use href="#box"/>
+    <text class="selection" x="99" y="22">Dewey and Louie</text>
+    <g class="permutation" transform="translate(0 52)">
+      <use href="#dewey" x="8" y="-12"/>
+      <text x="36" y="5">Dewey</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#louie" x="108" y="-12"/>
+      <text x="136" y="5">Louie</text>
+    </g>
+    <g class="permutation" transform="translate(0 85)">
+      <use href="#louie" x="8" y="-12"/>
+      <text x="36" y="5">Louie</text>
+      <text class="arrow" x="89" y="5">→</text>
+      <use href="#dewey" x="108" y="-12"/>
+      <text x="136" y="5">Dewey</text>
+    </g>
+  </g>
+</svg>

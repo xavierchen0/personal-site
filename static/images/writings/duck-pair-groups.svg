@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="378" height="431" viewBox="0 0 378 431"
+     role="img" aria-labelledby="title description">
+  <title id="title">Four-spot arrangements grouped by their two-spot arrangement</title>
+  <desc id="description">Each box names one two-spot arrangement in its heading and lists two four-spot arrangements underneath. In the Donald then Huey box, the last two ducks are Dewey then Louie in one row and Louie then Dewey in the other.</desc>
+  <style>
+    text { fill: #252732; font: 14px Inconsolata, ui-monospace, Menlo, Consolas, monospace; }
+    .pair { font-size: 18px; font-weight: bold; text-anchor: end; }
+    .kind { font-size: 14px; fill: #584a39; }
+  </style>
+  <defs>
+    <g id="head" stroke="#292a33" stroke-width="1.05" stroke-linejoin="round">
+      <path fill="#fffdf7" d="M5 10Q7 5 13 6q7 0 8 7c.8 4-2 8-7 9-5 1-8-1-10-4l-2-2 3 .3L3 13l2 .6z"/>
+      <ellipse cx="17.7" cy="12.4" rx="1.8" ry="3.1" fill="white" stroke-width=".7"/>
+      <ellipse cx="13.2" cy="12.5" rx="2.3" ry="3.6" fill="white" stroke-width=".7"/>
+      <path stroke-width="1.9" stroke-linecap="round" d="M14 12.6v1.3m4.2-1.7v1.2"/>
+      <path fill="#ffbc45" d="M10 16c2-2 4-.6 6.8-.4 2.6.2 4.4-2.4 6.4-2.1 2.5.6.2 3.7-2.3 5.1-4.6 2.3-8 .7-10.9-2.6z"/>
+    </g>
+    <g id="cap" stroke="#292a33" stroke-width="1.1" stroke-linejoin="round" fill="currentColor">
+      <path d="M3.6 10.6C2.4 3 7 .6 12.1 2c3.1.9 4.3 2.7 5.7 5.1l-2.6 1.7z"/>
+      <path d="M5.3 9.3c5-2 11.8-4.5 17.4-1.9-.3 1.3-3.8 1.1-7.1 2-4.3 1.2-6.4 2.2-10.1 2z"/>
+    </g>
+    <g id="donald">
+      <use href="#head"/>
+      <path fill="#292a33" d="M7 7.2Q3.4 8.4 1 6.6l.7 1.8L0 9q3 2 7.4-.5z"/>
+      <path fill="#3377ae" stroke="#292a33" stroke-width="1.1" d="M6.5 8C3 6.9 1.7 4 3.4 2.7 5.1 1 8.5 2 11.2 1.1c6.6-2.1 7.9 2.9 4.3 5.6l-4.3 2.6z"/>
+      <path fill="#243043" d="M5 7c3.8.8 7.6-.7 11-2.3l.9 2.2C13.8 9 8.8 11 5.9 9.8z"/>
+      <path fill="#dd534b" stroke="#292a33" stroke-width=".8" stroke-linejoin="round" d="m6.9 20 4 1.6 3.6-1.8.4 4.6-3.9-1.5-3.8 1.7z"/>
+    </g>
+    <g id="huey" color="#dc5551">
+      <use href="#head"/>
+      <use href="#cap"/>
+    </g>
+    <g id="dewey" color="#4f99d2">
+      <use href="#head"/>
+      <use href="#cap" transform="rotate(-9 10 8)"/>
+    </g>
+    <g id="louie" color="#59a36b">
+      <use href="#head"/>
+      <use href="#cap"/>
+    </g>
+    <g id="frame">
+      <rect x="1" y="1" width="368" height="134" rx="8" fill="#fff"/>
+      <path d="M1 9q0-8 8-8h352q8 0 8 8v24H1z" fill="#fff3e1"/>
+      <path d="M1 33h368" stroke="#d7bb91"/>
+      <text class="kind" x="14" y="22">Two-spot arrangement</text>
+      <text class="kind" x="185" y="54" text-anchor="middle">Four-spot arrangements</text>
+      <path d="M185 61v65" stroke="#b6b4b0" stroke-dasharray="3 4"/>
+      <rect x="1" y="1" width="368" height="134" rx="8" fill="none" stroke="#a68a65" stroke-width="1.5"/>
+    </g>
+  </defs>
+
+  <g class="group" transform="translate(4 4)">
+    <use href="#frame"/>
+    <text class="pair" x="356" y="23">Donald → Huey</text>
+    <g class="arrangement" transform="translate(0 75)">
+      <use href="#donald" x="15" y="-12"/>
+      <text x="43" y="5">Donald</text>
+      <use href="#huey" x="109" y="-12"/>
+      <text x="171" y="5" text-anchor="end">Huey</text>
+      <use href="#dewey" x="199" y="-12"/>
+      <text x="227" y="5">Dewey</text>
+      <use href="#louie" x="285" y="-12"/>
+      <text x="313" y="5">Louie</text>
+    </g>
+    <g class="arrangement" transform="translate(0 110)">
+      <use href="#donald" x="15" y="-12"/>
+      <text x="43" y="5">Donald</text>
+      <use href="#huey" x="109" y="-12"/>
+      <text x="171" y="5" text-anchor="end">Huey</text>
+      <use href="#louie" x="199" y="-12"/>
+      <text x="227" y="5">Louie</text>
+      <use href="#dewey" x="285" y="-12"/>
+      <text x="313" y="5">Dewey</text>
+    </g>
+  </g>
+
+  <g class="group" transform="translate(4 149)">
+    <use href="#frame"/>
+    <text class="pair" x="356" y="23">Huey → Donald</text>
+    <g class="arrangement" transform="translate(0 75)">
+      <use href="#huey" x="15" y="-12"/>
+      <text x="43" y="5">Huey</text>
+      <use href="#donald" x="92" y="-12"/>
+      <text x="171" y="5" text-anchor="end">Donald</text>
+      <use href="#dewey" x="199" y="-12"/>
+      <text x="227" y="5">Dewey</text>
+      <use href="#louie" x="285" y="-12"/>
+      <text x="313" y="5">Louie</text>
+    </g>
+    <g class="arrangement" transform="translate(0 110)">
+      <use href="#huey" x="15" y="-12"/>
+      <text x="43" y="5">Huey</text>
+      <use href="#donald" x="92" y="-12"/>
+      <text x="171" y="5" text-anchor="end">Donald</text>
+      <use href="#louie" x="199" y="-12"/>
+      <text x="227" y="5">Louie</text>
+      <use href="#dewey" x="285" y="-12"/>
+      <text x="313" y="5">Dewey</text>
+    </g>
+  </g>
+
+  <g class="group" transform="translate(4 294)">
+    <use href="#frame"/>
+    <text class="pair" x="356" y="23">Donald → Louie</text>
+    <g class="arrangement" transform="translate(0 75)">
+      <use href="#donald" x="15" y="-12"/>
+      <text x="43" y="5">Donald</text>
+      <use href="#louie" x="101" y="-12"/>
+      <text x="171" y="5" text-anchor="end">Louie</text>
+      <use href="#huey" x="199" y="-12"/>
+      <text x="227" y="5">Huey</text>
+      <use href="#dewey" x="285" y="-12"/>
+      <text x="313" y="5">Dewey</text>
+    </g>
+    <g class="arrangement" transform="translate(0 110)">
+      <use href="#donald" x="15" y="-12"/>
+      <text x="43" y="5">Donald</text>
+      <use href="#louie" x="101" y="-12"/>
+      <text x="171" y="5" text-anchor="end">Louie</text>
+      <use href="#dewey" x="199" y="-12"/>
+      <text x="227" y="5">Dewey</text>
+      <use href="#huey" x="285" y="-12"/>
+      <text x="313" y="5">Huey</text>
+    </g>
+  </g>
+</svg>
