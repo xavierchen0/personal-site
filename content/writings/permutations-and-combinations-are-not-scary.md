@@ -1,6 +1,6 @@
 +++
 date = '2026-12-02T19:25:16+08:00'
-draft = true
+draft = false
 title = 'Permutations and Combinations Are Not Scary'
 math = true
 +++
