@@ -138,25 +138,19 @@ four-spot arrangement that starts with that pair.
 
 ![Each box is labelled with a two-spot arrangement. In the Donald then Huey box, the two four-spot arrangements end with Dewey then Louie or Louie then Dewey.](/images/writings/duck-pair-groups.svg)
 
-Look at the first box and cover the last two ducks in both rows. How many
-different two-spot arrangements can you still see? Just one! Both rows now read
-“Donald, Huey”. Those two distinct four-spot arrangements give us the same
-two-spot arrangement, hence they are in the same box.
+Look at the first box. Dewey and Louie swap places between the two rows. Now
+cover those last two spots. Both rows read “Donald, Huey”! If we counted one
+pair per row, we'd count that same two-spot arrangement twice.
 
-How many four-spot arrangements give us that same two-spot arrangement? In other
-words, how many four-spot arrangements are in each box? Remember how we counted
-the choices for each spot? Let's do that for the two spots we're leaving out.
-
-In the first box, Donald and Huey are already in place. That leaves $4-2=2$
-spots outside our count. Who can go third? Either Dewey or Louie, so we have two
-choices. Once we pick one, the other has to go fourth. That's one choice. We can
-fill the excluded spots in $2 \times 1 = 2$ ways, and both give us “Donald,
-Huey” when we read just the first two spots.
-
-Try it in the tree below. Stop at the second duck and you've read a two-spot
-arrangement. Follow either branch to the fourth duck and you've read a four-spot
-arrangement. Every pair has $(4-2)! = 2$ endings, so every box contains exactly
-two four-spot arrangements.
+So if we pick any two-spot arrangement, how many four-spot arrangements start
+with it? Follow a path to the second duck in the tree below. You've fixed the
+first two spots. Either of the two remaining ducks can go third, and the other
+must go fourth. That gives us $(4-2)! = 2 \times 1 = 2$ ways to finish from
+whichever pair we started with. The $(4-2)$ represents the number of spots we
+are left with after fixing the first two spots to keep for our two-spot
+arrangement. $(4-2)!$ gives us the number of ways to arrange the remaining
+items, which also tells us the number of four-spot arrangments that correspond
+with the same two-spot arrangment.
 
 ![Each path through the second duck gives one two-spot arrangement. The two endings in the shaded group complete two different four-spot arrangements.](/images/writings/ducks-two-spot-tree.svg)
 
